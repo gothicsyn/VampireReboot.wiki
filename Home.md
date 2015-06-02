@@ -2,84 +2,48 @@ This is version 2 of the Vampyre Legends 3D interactive game. What the final ver
 
 It is also part of my learning to code and use Unity. This is a re-written version that is built expressly using Unity 5.
 
-= '''Games''' =
-
-== Only One ==
-== How Long ... ? ==
-'''The Low Down'''
+# The Story
 
 [[Information]]
 
+# Characters
 
-'''Characters'''
+[[Aerian Elcarus]]
 
-[[Olive Andwell]]
+[[Hades Elcarus]]
 
-[[Vanessa Chang]]
+[[Kane Elcarus]]
 
-[[Aaron Gibbs]]
+[[Stacy Ravensfield]]
 
-[[Karen Lamia]]
+[[Elsa]]
 
-[[Alexandria Ling]]
+[[]]
 
-[[Michelle Maxwell]]
+[[]]
 
-[[Michael Wells]]
+[[]]
 
-[[Rachael Wells]]
+# Enemies
 
-
-'''Enemies'''
-
-[[ATAC Soldier]]
+[[5th Vampyre Soldier]]
 
 [[Zombie]]
 
 [[Hunter]]
 
-[[Prometheus]]
+[[Spider]]
 
+# The Everlands
 
-'''Leyton City'''
+[[Dentarius]]
 
-[[Anorak Biotechnology]]
+[[Elvera]]
 
-[[Medico Pharmaceuticals]]
+# The Team
 
-== Task Force Alpha ==
-== Lost Valley ==
+Pretty Much Just Me
 
-= '''Staff''' =
+# Copyright
 
-== Management ==
-
-[[Shaun Steer]] (Founder and Lead Designer)
-
-[[Mark Plant]] (Founder and Lead Designer)
-
-== Designers ==
-
-[[Mike Cahill]] ()
-
-[[Tristan Hodgson]] ()
-
-[[Langton Gwasera]] ()
-
-== Programmers ==
-
-[[Jason Creswell]] ()
-
-[[Luke Cragg]] ()
-
-[[Alex Lee]] ()
-
-[[James Winfindale]] ()
-
-== Artists ==
-
-[[Jake McCann]] (Lead Artist and Level Designer)
-
-[[Lloyd James]] (3D Environement Artist)
-
-[[Jade Holt]] (Concept Artist)
+Copyright Devils Inc 1993 - 2015
