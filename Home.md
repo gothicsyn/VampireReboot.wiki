@@ -2,8 +2,6 @@ This is version 2 of the Vampyre Legends 3D interactive game. What the final ver
 
 It is also part of my learning to code and use Unity. This is a re-written version that is built expressly using Unity 5.
 
-
-
 = '''Games''' =
 
 == Only One ==
