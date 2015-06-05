@@ -14,11 +14,13 @@ It is also part of my learning to code and use Unity. This is a re-written versi
 
 [[Kane Elcarus]]
 
-[[Stacy Ravensfield]]
+# NPC
 
-[[Elsa Neverlong]]
+[[Stacy Ravensfield]] Healer
 
-[[Annie Evershore]]
+[[Elsa Neverlong]] Dressmaker
+
+[[Annie Evershore]] Maid
 
 [[]]
 
