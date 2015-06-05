@@ -16,9 +16,9 @@ It is also part of my learning to code and use Unity. This is a re-written versi
 
 [[Stacy Ravensfield]]
 
-[[Elsa]]
+[[Elsa Neverlong]]
 
-[[]]
+[[Annie Evershore]]
 
 [[]]
 
